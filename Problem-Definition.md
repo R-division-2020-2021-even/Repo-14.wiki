@@ -28,7 +28,7 @@ A new shopping mall in Hubballi is interested in having an innovative interactiv
 |Sl.No| Observations from Surveys |Requirements|
 |-----|---------------------------|------------|
 |1|Machine Activation| Can be activated through bluetooth |
-|2|Number of players| 1 0r max. 2 players|
+|2|Number of players| 1 or max. 2 players|
 |3|Functions at the end| It should indicate winner and high score |
 |4|Weight of machine|It should be semi-portable(mid-range weight)|
 
