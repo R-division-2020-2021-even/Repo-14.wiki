@@ -6,21 +6,21 @@ A new shopping mall in Hubballi is interested in having an innovative interactiv
 
 
 ### 1.1 Question and Answer-
-|Sl.No|Questions|Answers|Objective(O)/Function(F)/Constraints(C)|
+|Sl.No|Questions|Answers|Objective/Function/Constraints|
 |-----|---------|-------|-----|
-|1|What should be the power source?|It should be able to work on both power source AC and DC|C|
-|2|How should the machine be activated?|It is good if the client is able to activate through bluetooth |F|
-|3|Are there any special features expected?|It is better if we have increasing difficulty in name of levels |O|
-|4|What mode of gaming should machine have?|It should be completely through offline mode |C|
-|5|Should the machine be user's friendly or client's friendly?|Both options are accepted |O|
-|6|The number of players expected?|It should be either single player or dual |C|
-|7|Should the scores of users to be displayed?|Yes |F|
-|8|Are there things that client wants machines to be indicating?|It could indicate winner / high score etc |F|
-|9|Should the machine be portable or completely fixed?|It should be semi-portable |O|
-|10|Do you expect a time limit for a game?|Yes |F|
-|11|What should be the weight of machine?|Better as less weight as possible |O|
-|12|What should be the size of the machine?|It should not exceed 5x5x5 ft |C|
-|13|How will the game end in single player mode?|If the user hits wrong button then the game finishes |O|
+|1|What should be the power source?|It should be able to work on both power source AC and DC| Constraint|
+|2|How should the machine be activated?|It is good if the client is able to activate through bluetooth |Function|
+|3|Are there any special features expected?|It is better if we have increasing difficulty in name of levels |Objective|
+|4|What mode of gaming should machine have?|It should be completely through offline mode | Constraint|
+|5|Should the machine be user's friendly or client's friendly?|Both options are accepted |Objective|
+|6|The number of players expected?|It should be either single player or dual | Constraint|
+|7|Should the scores of users to be displayed?|Yes |Function|
+|8|Are there things that client wants machines to be indicating?|It could indicate winner / high score etc |Function|
+|9|Should the machine be portable or completely fixed?|It should be semi-portable |Objective|
+|10|Do you expect a time limit for a game?|Yes |Function|
+|11|What should be the weight of machine?|Better as less weight as possible |Objective|
+|12|What should be the size of the machine?|It should not exceed 5x5x5 ft | Constraint|
+|13|How will the game end in single player mode?|If the user hits wrong button then the game finishes |Objective|
 
 
 ### 1.2 Basic survey and Requirements-
