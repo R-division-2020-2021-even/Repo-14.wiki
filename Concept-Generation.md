@@ -24,3 +24,12 @@
 # FUNCTION TREE
 
 ![IMG-20210614-WA0030](https://user-images.githubusercontent.com/83966554/121872142-8e01d900-cd22-11eb-92fc-b6806ed5ccef.jpg)
+
+# MORPHOLOGICAL CHART
+|Sl.NO.| SUB-FUNCTIONS| Means1| Means2| Means3| Means4|
+|------|--------------|-------|-------|-------|-------|
+|1|Display|LCD screen|7 segment| Dot matrix| CRT|
+|2|Wireless activation| HC05| IR| HC04| Laser|
+|3|Timer| Stopwatch| IC timer| Program timer| Countdown|
+|4|Input| Push buttons| Press springs| Touch lines| Switches|
+|5|Press sensing| PIR(Non extensive)| input| HC04| PS diode|
