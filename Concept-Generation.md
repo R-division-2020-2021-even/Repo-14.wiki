@@ -26,3 +26,5 @@
 ![IMG-20210614-WA0030](https://user-images.githubusercontent.com/83966554/121872142-8e01d900-cd22-11eb-92fc-b6806ed5ccef.jpg)
 
 # MORPHOLOGICAL CHART
+![IMG_20210615_193320](https://user-images.githubusercontent.com/83966554/122067733-735a5d80-ce11-11eb-9634-6e96552836fd.jpg)
+
