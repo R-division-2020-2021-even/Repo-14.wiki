@@ -7,7 +7,6 @@
 <br/>
 
 ## Accept the Aspects 
-<br/>
 This game will help or make user active and reactive.<br/>
 As the game goes on it makes the user blend into it.<br/>
 Game is designed in such a way that it increases alertness of human brain and also increases the reflex of the body.<br/>
