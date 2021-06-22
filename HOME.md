@@ -16,7 +16,7 @@ Game is designed in such a way that it increases alertness of human brain and al
 ### The major part of this game machine will be the brain of the machine in this case it is Arduino.<br/>
 As the whole thing is basically oriented around code; therefore that will decide the completeness of the machine. The whole user experience and control system are dipped towards and exist only because of the 'CODE'.<br/>
 
-## The original 'Whack the Button' <br/>
+## The original 'Whack the Mole' <br/>
 ![whack a mole](https://user-images.githubusercontent.com/83963654/122864434-47276b00-d342-11eb-859f-804faa35a103.png)
 
 
