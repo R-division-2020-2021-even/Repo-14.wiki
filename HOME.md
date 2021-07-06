@@ -1,6 +1,6 @@
 ##  Team 14 Project Information :
  
-# --------------------|_** Whack the button **_|----------------------
+# --------------------|_Whack the button_|----------------------
  
 ### In, this project of Game Machine we are going to design a machine which would give user a new and wonderful experience. The concept of this game is basically taken from a traditional game named 'Whack the Mole'. We have just modified the concept of that game and have turned up with the new thing in which we will be using modern days(today’s) components to just add upon the spice and follow up and last days' games as to maintain its essence.<br/>
 <br/>
